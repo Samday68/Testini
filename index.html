@@ -203,9 +203,13 @@ body.day-mode #tradeInfoPanel { width: 100%; background: #111; border: 1px solid
 
 /* ===== DESKTOP FULL SCREEN ===== */
 @media (min-width: 769px) {
-  #rightSection { flex: 0 0 192px; min-width: 192px; }
-  .draw-panel { width: 90px; height: 90px; flex: 0 0 90px; }
-  #trendDrawBox { flex-direction: row; flex-wrap: nowrap; gap: 4px; }
+  #rightSection { flex: 0 0 192px; min-width: 192px; align-items: flex-start; }
+  #trendDrawBox { display: flex !important; flex-direction: row !important; flex-wrap: nowrap !important; gap: 4px; width: 100%; }
+  .draw-panel { width: 90px !important; height: 90px !important; flex: 0 0 90px !important; min-width: 90px; max-width: 90px; }
+  #trendBellBox { width: calc(75% - 2px); align-self: flex-end; }
+  #tradingPanel { width: 100%; }
+  #tradeChart { width: 100%; }
+  #tradeInfoPanel { width: 100%; }
   #topbar { flex-wrap: nowrap; }
   #apiInput { max-width: 200px; }
   #price { flex-shrink: 0; }
